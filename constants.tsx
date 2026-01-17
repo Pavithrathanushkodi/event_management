@@ -204,5 +204,5 @@ export const SERVICES: Service[] = [
   }
 ];
 
-export const OWNER_WHATSAPP = "919000000000"; // Placeholder - owner's number
+export const OWNER_WHATSAPP = "6380799877 "; // Placeholder - owner's number
 export const OWNER_EMAIL = "nannilamaashar@gmail.com";
